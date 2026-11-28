@@ -11750,13 +11750,13 @@ departureMode: "fixed",
     dates: [
       
   //{ label: "15 Nov - 24 Nov", start: "2026-11-15", end: "2026-11-24" },
-  { label: "29 Nov - 08 Dec", start: "2026-11-29", end: "2026-12-08" },
+  //{ label: "29 Nov - 08 Dec", start: "2026-11-29", end: "2026-12-08" },
     ],
 
     confirmedDepartures: [
   {
     date: "2026-11-29",
-    showOnHomepage: true,
+    showOnHomepage: false,
     seatsLeft: 3,
     status: "confirmed"
   },

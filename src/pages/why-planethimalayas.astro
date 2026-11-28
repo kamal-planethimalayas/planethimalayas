@@ -18,6 +18,41 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
         </div>
     </section>
     
+    <!-- OUR EXPERIENCE SECTION -->
+<section class="why-experience-section reveal">
+  <div class="container">
+    <div class="why-experience-content">
+      <span class="section-kicker">THE EXPERIENCE BEHIND EVERY TREK</span>
+      <h2>Experience That <span>Makes a Difference</span></h2>
+
+      <p>
+        We are a team of mountaineers and avid trekkers who have explored
+        the length and breadth of the Indian Himalayas, from Kashmir to
+        Sikkim. Years on the trail have taught us what a good trek demands,
+        what the mountains can throw at you, and how much the people
+        supporting you matter.
+      </p>
+
+      <p>
+        We bring that experience into every trek we organise. From choosing
+        the right guides and trek leaders to selecting our support staff,
+        equipment and on-trail arrangements, every decision is made with
+        care and sound mountain knowledge. We don't treat safety as a
+        checklist or an afterthought. It informs how we plan, who we work
+        with and how we look after our trekkers throughout the journey.
+      </p>
+
+      <p>
+        The difference is felt on the trail: in the confidence of a
+        well-led group, the attention given to each trekker and the
+        reassurance of having an experienced team beside you when
+        conditions become challenging. Our aim is simple — that you return
+        with wonderful memories of the mountains, knowing you were in
+        capable hands.
+      </p>
+    </div>
+  </div>
+</section>
 
     <style>
         /* General container */
@@ -94,5 +129,62 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
 }
 }
 
+/* OUR EXPERIENCE SECTION */
+.why-experience-section {
+  background: #fafafa;
+  padding: 1rem 1rem;
+}
+
+.why-experience-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section-kicker {
+  display: block;
+  font-family: Roboto, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #ff7300;
+  margin-bottom: 0.8rem;
+}
+
+.why-experience-content h2 {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 2.2rem;
+  color: #222;
+  margin: 0 0 1.8rem;
+}
+
+.why-experience-content h2 span {
+  color: #ff7300;
+}
+
+.why-experience-content p {
+  font-family: Roboto, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #555;
+  margin: 0 0 1.2rem;
+  max-width: 1200px;
+}
+
+@media (max-width: 768px) {
+  .why-experience-section {
+    padding: 3rem 1.2rem;
+  }
+
+  .why-experience-content h2 {
+    font-size: 1.75rem;
+    line-height: 1.25;
+  }
+
+  .why-experience-content p {
+    font-size: 0.98rem;
+    line-height: 1.75;
+  }
+}
     </style>
 </Layout>
