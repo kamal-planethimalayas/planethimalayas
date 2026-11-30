@@ -12,7 +12,7 @@ export const treks = [
     season: ["monsoon"],
     month: ["july", "august", "september"],
     region: "ladakh",
-    duration: "7 Nights / 7 Days",
+    duration: "7 Nights / 8 Days",
     coordinates: [
       [34.16200282733371, 77.58790916486291],   // Leh
     [34.14363431465661, 77.48336198607507], // Indus Vieqwpoint
@@ -59,7 +59,7 @@ export const treks = [
 
     overview: {
       facts: [
-        { emoji: "⏳", label: "Trek Duration", value: "7 Nights / 7 Days" },
+        { emoji: "⏳", label: "Trek Duration", value: "7 Nights / 8 Days" },
         { emoji: "⚡", label: "Trek Grade", value: "Modrate / Difficult" },
         { emoji: "🏔️", label: "Max Altitude", value: "17,100 ft (Kongmaru La)" },
         { emoji: "⚡", label: "Trek Distance", value: "55–60 Km" },
@@ -73,7 +73,7 @@ export const treks = [
     },
 
     departureMode: "fixed",
-    price: 24900,
+    price: 34900,
     priceNote: "* Leh to Leh",
     addons: {
       transport: null,
@@ -141,6 +141,11 @@ export const treks = [
   day: 7,
   title: "Nimaling → Chokdo via Kongmaru La (17,300 ft / 5,275 m) → Drive to Leh | Trek Distance: 13 km | 7–8 hrs",
   details: "Start early and cross the stream near the Nimaling campsite before beginning the long climb to Kongmaru La—the highest point of the Markha Valley Trek. The ascent takes around 2–3 hours and is strenuous but rewarding, opening to magnificent views of the Karakoram range, the Indus Valley, the Ladakh Range, and even the distant K2 on a clear day. Colorful prayer flags flutter in the wind at the top, and surprisingly, there is often decent mobile network here. From the pass, the trail descends steeply through narrow rocky sections before easing out towards the villages of Chikirmo and Chokdo. The descent is long and can be hard on the knees, but the scenery of the Indus Valley remains spectacular throughout. Upon reaching Chokdo, board your vehicle for the 60 km (approx 2–3 hrs) drive back to Leh. Spend the evening resting in your hotel and celebrating the completion of the Markha Valley Trek."
+  },
+  {
+    day: 8,
+    title: "Departure from Leh / Continue with Further Plans",
+    details: "After breakfast, check out of the hotel and transfer to Leh Airport for your onward journey. Alternatively, if you have further plans in Ladakh, continue your journey with additional exploration or onward travel arrangements."
   },
  
 ],
@@ -234,7 +239,7 @@ export const treks = [
     season: ["monsoon"],
     month: ["july", "august", "september"],
     region: "ladakh",
-    duration: "9 Nights / 9 Days",
+    duration: "9 Nights / 10 Days",
 
     coordinates: [
       [34.16200282733371, 77.58790916486291],   // Leh
@@ -286,7 +291,7 @@ export const treks = [
 
     overview: {
       facts: [
-        { emoji: "⏳", label: "Trek Duration", value: "9 Nights / 9 Days" },
+        { emoji: "⏳", label: "Trek Duration", value: "9 Nights / 10 Days" },
         { emoji: "⚡", label: "Trek Grade", value: "Moderate to Difficult" },
         { emoji: "🏔️", label: "Max Altitude", value: "17,100 ft (Kongmaru La)" },
         { emoji: "🥾", label: "Trek Distance", value: "72–75 km" },
@@ -316,7 +321,7 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
     },
 
     departureMode: "on-request",
-    price: 34900,
+    price: 44900,
     priceNote: "* Leh to Leh",
     addons: {
       transport: null,
@@ -403,6 +408,12 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
   details:
     "Begin well before sunrise for the final and most rewarding day of the expedition. Leaving Nimaling behind, cross the nearby stream before starting the steady ascent towards Kongmaru La, the highest point of the Markha Valley 2 Passes Trek. The climb is gradual but demanding due to the altitude, rewarding every step with increasingly spectacular views of Kang Yatse and the surrounding Ladakh ranges. Upon reaching Kongmaru La (17,100 ft), colourful prayer flags flutter against an endless panorama of the Karakoram, Ladakh and Zanskar ranges, celebrating your successful crossing of the second great Himalayan pass. After taking time to absorb the achievement, begin the long descent through one of Ladakh's most extraordinary gorges, where mineral-rich rock formations display stunning shades of red, purple, green and gold carved by ancient glaciers and flowing water. The trail eventually reaches Chokdo, where your vehicle awaits for the drive back to Leh through the scenic Indus Valley. By evening, arrive in Leh with unforgettable memories of crossing two spectacular Himalayan passes, walking through remote villages, experiencing Ladakhi hospitality and discovering one of the most remarkable trekking routes in the Indian Himalayas."
 },
+
+ {
+    day: 10,
+    title: "Departure from Leh / Continue with Further Plans",
+    details: "After breakfast, check out of the hotel and transfer to Leh Airport for your onward journey. Alternatively, if you have further plans in Ladakh, continue your journey with additional exploration or onward travel arrangements."
+  },
     ],
 
         didYouKnow: [
@@ -535,7 +546,7 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
   "season": ["winter"],
   "month": ["january", "february", "march"],
   "region": "ladakh",
-  "duration": "9 Nights / 10 Days",
+  "duration": "7 Nights / 8 Days",
 
   "coordinates": [
     [34.16200282733371, 77.58790916486291],   // Leh
@@ -586,7 +597,7 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
 
     overview: {
       facts: [
-        { emoji: "⏳", label: "Trek Duration", value: "9 Nights / 10 Days" },
+        { emoji: "⏳", label: "Trek Duration", value: "7 Nights / 8 Days" },
         { emoji: "⚡", label: "Trek Grade", value: "Moderate" },
         { emoji: "🏔️", label: "Max Altitude", value: "4,000 m (13,100 ft)" },
         { emoji: "⚡", label: "Trek Distance", value: "75 Km (approx.)" },
@@ -610,23 +621,23 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
       offloadingNote: "* Maximum weight 9kg/bag"
     },
 
-    inclusionsNote: "🍽️ All Meals – Nutritious meals provided from packed lunch on Day 3 to breakfast on Day 7",
+    inclusionsNote: "🍽️ All Meals – Nutritious meals provided from packed lunch on Day 3 to packed lunch on Day 7",
 
     dates: [
-    { label: "13 Dec - 22 Dec", start: "2026-12-13", end: "2026-12-22" },
-{ label: "27 Dec - 05 Jan", start: "2026-12-27", end: "2027-01-05" },
-{ label: "10 Jan - 19 Jan", start: "2027-01-10", end: "2027-01-19" },
-{ label: "24 Jan - 02 Feb", start: "2027-01-24", end: "2027-02-02" },
-{ label: "07 Feb - 16 Feb", start: "2027-02-07", end: "2027-02-16" },
-{ label: "21 Feb - 02 Mar", start: "2027-02-21", end: "2027-03-02" },
-    ],
+  { label: "19 Dec - 26 Dec", start: "2026-12-19", end: "2026-12-26" },
+  { label: "26 Dec - 02 Jan", start: "2026-12-26", end: "2027-01-02" },
+  { label: "09 Jan - 16 Jan", start: "2027-01-09", end: "2027-01-16" },
+  { label: "23 Jan - 30 Jan", start: "2027-01-23", end: "2027-01-30" },
+  { label: "06 Feb - 13 Feb", start: "2027-02-06", end: "2027-02-13" },
+  { label: "20 Feb - 27 Feb", start: "2027-02-20", end: "2027-02-27" },
+],
 
     confirmedDepartures: [
   {
-    date: "2026-12-13",
+    date: "2026-12-19",
     showOnHomepage: true,
-    seatsLeft: 8,
-    status: "upcoming"
+    seatsLeft: 7,
+    status: "confirmed"
   }
 ],
 
@@ -640,58 +651,50 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
     ],
 
     
+
 itinerary: [
   {
     day: 1,
     title: "Arrival and Reporting at Leh (3,500 m)",
-    details: "Arrive in Leh and transfer to your hotel. The day is reserved for rest and initial acclimatization after flying directly to approximately 3,500 m. Avoid strenuous activities, unnecessary walking and alcohol. Keep yourself warm, drink fluids regularly and inform your trek leader if you experience a headache, nausea, dizziness or unusual breathlessness. Winter temperatures can fall to around -15°C during the day and -20°C or lower at night. Attend the trek briefing, complete equipment checks and prepare for the journey into the Markha Valley. Overnight stay in a hotel in Leh."
+    details: "Arrive in Leh and transfer to your hotel. The day is reserved for rest and initial acclimatization after flying directly to approximately 3,500 m. Avoid strenuous activities, unnecessary walking and alcohol. Keep yourself warm, drink fluids regularly and inform your trek leader if you experience a headache, nausea, dizziness or unusual breathlessness. Attend the trek briefing, complete equipment checks and prepare for the journey into the Markha Valley. Overnight stay in a hotel in Leh."
   },
   {
     day: 2,
     title: "Acclimatization and Relaxed Exploration of Leh (3,500 m)",
-    details: "Spend another day acclimatizing before beginning the trek. Depending on weather, road conditions and how you feel, you may take a relaxed walk through Leh Market, explore the exterior and accessible areas of Leh Palace, or visit a nearby monastery such as Shanti Stupa if conditions permit. Keep sightseeing flexible and avoid strenuous climbs or trying to cover too many places. Enjoy a relaxed evening at Leh Market, shop for local handicrafts and winter essentials, and return to the hotel early. Daytime temperatures may remain around -5°C to -15°C, with nighttime lows around -15°C to -20°C or colder. Proper rest is essential before entering the remote valley. Overnight stay in a hotel in Leh."
+    details: "Spend another day acclimatizing before beginning the trek. Depending on weather, road conditions and how you feel, enjoy a relaxed exploration of Leh Market, visit Leh Palace or head towards Shanti Stupa if conditions permit. Keep sightseeing flexible and avoid strenuous climbs or covering too many places. Return to the hotel early and prepare for the journey into the remote Markha Valley. Proper rest is essential before the trek. Overnight stay in a hotel in Leh."
   },
   {
     day: 3,
-    title: "Leh → Chilling → Skiu (3,400 m) | Drive: Approx. 60 km | Trek: 5–7 km | 3–4 hrs",
-    details: "After breakfast, drive from Leh towards Chilling, following the scenic Indus Valley before reaching the Zanskar confluence and the approach to Hemis National Park. The drive generally takes around 2–3 hours, subject to winter road conditions. Begin trekking towards Skiu along the Markha River, passing rugged valley walls, barren mountain slopes and scattered winter settlements. The relatively gentle trail offers an introduction to the frozen landscapes of Ladakh. Snow and ice may cover sections of the path, so follow your trek leader's instructions and use appropriate traction equipment. Temperatures may fall to around -10°C to -15°C during the day and -20°C to -25°C at night. Overnight stay in a pre-confirmed village teahouse."
+    title: "Leh → Chilling → Skiu → Sara (Approx. 3,500 m) | Drive: Approx. 60 km | Trek: 10–12 km | 5–7 hrs",
+    details: "After breakfast, drive from Leh towards Chilling, following the scenic Indus Valley before reaching the Zanskar confluence and the approach to Hemis National Park. The drive generally takes around 2–3 hours, subject to winter road conditions. From Chilling, continue towards Skiu, the starting point of the trek. Begin walking along the Markha River through a striking landscape of rugged valley walls, barren mountain slopes and scattered winter settlements. Continue towards Sara, following the river corridor through open stretches and narrow sections of the valley. Snow and ice may cover parts of the trail, so maintain a steady pace and follow your trek leader's instructions. Overnight stay in a pre-confirmed village teahouse in Sara."
   },
   {
     day: 4,
-    title: "Skiu → Sara (Approx. 3,500 m) | Trek Distance: 10 km | 5–6 hrs",
-    details: "Continue deeper into the Markha Valley along a landscape of rocky riverbanks, frozen streams, weathered mountain slopes and traditional Ladakhi settlements. The trail follows the Markha River through open stretches and narrow sections of the valley, with minor ascents and descents. Watch for Himalayan blue sheep on the surrounding slopes and winter birds among sheltered patches of vegetation. Snow-covered or frozen sections may slow progress, so maintain a steady pace and take regular warming breaks. Expect daytime temperatures around -10°C to -15°C and nighttime lows near -20°C to -25°C, depending on weather and wind exposure. Overnight stay in a pre-confirmed village teahouse in Sara."
+    title: "Sara → Markha (Approx. 3,700 m) | Trek Distance: Approx. 10 km | 6–7 hrs",
+    details: "Continue deeper into the Markha Valley towards Markha, one of the region's principal traditional settlements. The trail follows the river corridor through rocky terrain, frozen streams, weathered mountain slopes and small Ladakhi villages. Pass traditional structures and mani walls that reflect the valley's rich cultural heritage. As you approach Markha, the landscape opens up to reveal a dramatic setting of snow-dusted mountains and frozen river stretches. Winter conditions can make sections of the trail demanding, particularly where ice covers the path. Overnight stay in a pre-confirmed village teahouse in Markha."
   },
   {
     day: 5,
-    title: "Sara → Markha (Approx. 3,700 m) | Trek Distance: 10 km | 6–7 hrs",
-    details: "Today's walk takes you farther into the heart of the Markha Valley. Follow rugged trails through the small settlement of Chalak, pass mani walls and traditional village structures, and continue towards Markha, one of the valley's principal settlements. In winter, the river corridor transforms into a striking landscape of frozen patches, exposed stones and snow-dusted mountains. Sections of the route may require careful navigation around ice, and river crossings must only be attempted where your guide has confirmed a safe passage. Markha offers an opportunity to experience the region's distinctive architecture and cultural heritage. Daytime temperatures may range from -10°C to -15°C, while nighttime lows can reach -25°C to -30°C, particularly in exposed conditions. Overnight stay in a pre-confirmed village teahouse."
+    title: "Markha → Hankar (Approx. 4,000 m) | Trek Distance: Approx. 10–11 km | 6–7 hrs",
+    details: "Leave Markha and continue upstream towards Hankar, following a rugged trail across rocky terrain and frozen sections of the river valley. Pass through the dramatic landscape around Umlung, where the surrounding mountains become increasingly prominent and views towards the Kang Yatse massif begin to emerge. The route involves uneven ground, boulders and gradual altitude gain, making careful foot placement and a measured pace important. Arrive at Hankar, a traditional settlement known for its stone houses and the ruins of its old fort, set beneath the imposing mountain landscape. Overnight stay in a pre-confirmed village teahouse in Hankar."
   },
   {
     day: 6,
-    title: "Markha → Hankar (Approx. 4,000 m) | Trek Distance: 10–11 km | 6–7 hrs",
-    details: "Leave Markha and continue upstream towards Hankar, following a more rugged trail across rocky terrain and frozen sections of the river valley. Pass the dramatic landscape around Umlung and look for views of the Kang Yatse massif as the surrounding mountains become increasingly prominent. The route includes uneven ground, boulders and gradual altitude gain, making careful foot placement and a measured pace important. Hankar's traditional stone houses and the ruins of its old fort create a striking setting beneath the surrounding mountains. Daytime temperatures may remain around -10°C to -15°C, while nighttime temperatures can fall to -25°C to -30°C or lower. Wind chill may make conditions feel considerably colder. Overnight stay in a pre-confirmed village teahouse."
+    title: "Hankar Exploration → Return to Markha (Approx. 3,700 m) | Trek Distance: Approx. 12–14 km | 6–7 hrs",
+    details: "Begin the day by exploring Upper Hankar and its elevated viewpoints. The old monastery, traditional settlement and surrounding mountain scenery offer a closer look at the cultural landscape of the upper Markha Valley. On clear days, enjoy impressive views towards the Kang Yatse peaks and the rugged mountain ranges of Ladakh. After exploration, retrace your route downstream towards Markha, descending through the upper valley and across familiar riverbank trails. The day's progress will depend on snow conditions, visibility and the time required for exploration. Start early to allow sufficient daylight for the return journey. Overnight stay in a pre-confirmed village teahouse in Markha."
   },
   {
     day: 7,
-    title: "Hankar Exploration and Return to Markha (Approx. 3,700 m) | Trek: 12–14 km | 6–7 hrs",
-    details: "Begin with an exploration of Upper Hankar and its elevated viewpoints, where the old monastery and traditional settlement offer a closer look at the valley's cultural landscape. On clear days, the surrounding terrain provides impressive views towards the Kang Yatse peaks and the stark mountain ranges of Ladakh. After exploring, retrace your route towards Markha, descending through the rugged upper valley and across familiar riverbank trails. The day's progress will depend on snow conditions, visibility and the time required for the exploration. Start early and maintain enough daylight for the return journey. Temperatures may range from -10°C to -15°C during the day, with nighttime lows around -25°C or colder. Overnight stay in a pre-confirmed village teahouse in Markha."
+    title: "Markha → Sara → Skiu → Chilling → Leh (3,500 m) | Trek: Approx. 20–22 km | 8–10 hrs + Drive",
+    details: "Begin the final trekking day by retracing the trail from Markha towards Sara and onward to Skiu. Walk through the familiar winter landscapes of the Markha River corridor, passing traditional settlements, rocky riverbanks and frozen sections before reaching the roadhead. The combined trekking distance is approximately 20–22 km, making this a long day on the trail. Snow and ice may slow progress, so an early start and a steady pace are essential. A vehicle will meet the group at Skiu or the designated roadhead for the return drive to Leh via Chilling. The drive generally takes around 2–3 hours, depending on road conditions. On arrival in Leh, enjoy a warm shower, dinner and a well-earned rest. Overnight stay in a hotel in Leh."
   },
   {
     day: 8,
-    title: "Markha → Sara (Approx. 3,500 m) | Trek Distance: 10 km | 5–6 hrs",
-    details: "Retrace your route down the Markha Valley towards Sara. The return journey brings a different perspective to the dramatic mountain walls, frozen river stretches, traditional settlements and open valley landscapes encountered earlier in the trek. Although the overall route descends gradually, icy surfaces and uneven terrain can make winter walking demanding. Take regular breaks, protect exposed skin from the cold and maintain a steady pace. Depending on the weather, daytime temperatures may range from -10°C to -15°C, with nighttime lows around -20°C to -25°C. Overnight stay in a pre-confirmed village teahouse in Sara."
-  },
-  {
-    day: 9,
-    title: "Sara → Skiu → Chilling → Leh (3,500 m) | Trek: Approx. 14–15 km | 7–8 hrs + Drive",
-    details: "Begin the final trekking day by retracing the trail from Sara towards Skiu and onward to Chilling. Walk through the familiar winter landscapes of the Markha River corridor, passing rocky riverbanks, frozen sections and mountain slopes before reaching the roadhead. The combined distance is approximately 14–15 km, and progress may be slower if snow or ice affects the trail. A vehicle will meet the group at Chilling for the return drive to Leh, generally taking around 2–3 hours depending on road conditions. Expect daytime temperatures along the route to remain well below freezing, potentially around -10°C to -15°C, with colder conditions possible in shaded sections. On arrival in Leh, enjoy a warm shower, dinner and a well-earned rest. Overnight stay in a hotel in Leh."
-  },
-  {
-    day: 10,
-    title: "Departure from Leh",
-    details: "After breakfast, check out of the hotel and transfer to Leh Airport for your onward journey. Winter flight operations can be affected by snowfall, fog and poor visibility, so allow flexibility in your travel plans and avoid scheduling important onward connections too tightly. Your winter Markha Valley adventure concludes with memories of frozen river landscapes, remote Ladakhi settlements, traditional mountain culture and the spectacular scenery of the upper valley."
+    title: "Departure from Leh / Continue with Further Plans",
+    details: "After breakfast, check out of the hotel and transfer to Leh Airport for your onward journey. Alternatively, if you have further plans in Ladakh, continue your journey with additional exploration or onward travel arrangements. Winter flight operations can be affected by snowfall, fog and poor visibility, so allow flexibility in your travel plans and avoid scheduling important onward connections too tightly. Your Markha Valley winter adventure concludes with memories of frozen river landscapes, remote Ladakhi settlements, traditional mountain culture and the spectacular scenery of the upper valley."
   }
 ],
+
 
     didYouKnow: [
   "<b>The Markha River becomes a frozen highway!</b> – In winter, long stretches of the river turn into thick ice, letting trekkers walk and glide across it just like the Chadar, but in a far quieter environment.",
@@ -1640,8 +1643,8 @@ After breakfast, trek back through familiar meadows to the Doodhpathri roadhead.
   {
     id: "pin-bhaba-pass-trek",
     name: "Pin Bhaba Pass Trek",
-    tags: ["pro", "pass", "crossover", "glacier", "national-park"],
-    difficulty: ["difficult"],
+    tags: ["intermediate", "pro", "pass", "crossover", "glacier", "national-park"],
+    difficulty: ["moderate", "difficult"],
     season: ["monsoon", "autumn"],
     month: ["july", "august", "september", "october"],
     region: "himachal pradesh",
@@ -1669,7 +1672,7 @@ After breakfast, trek back through familiar meadows to the Doodhpathri roadhead.
     overview: {
       facts: [
         { emoji: "⏳", label: "Trek Duration", value: "6 Nights / 7 Days" },
-        { emoji: "⚡", label: "Trek Grade", value: "Difficult" },
+        { emoji: "⚡", label: "Trek Grade", value: "Moderate/Difficult" },
         { emoji: "🏔️", label: "Max Altitude", value: "16,105 ft (Pin Bhaba Pass)" },
         { emoji: "⚡", label: "Trek Distance", value: "50 Km" },
         { emoji: "🌤️", label: "Best Time", value: "July to mid-September" },
@@ -3858,7 +3861,7 @@ confirmedDepartures: [
 {
   id: "kalihani-pass-trek",
   name: "Kalihani Pass Trek",
-  tags: ["intermediate", "pass", "glacier", "offbeat"],
+  tags: ["intermediate", "pro", "pass", "glacier", "offbeat"],
   difficulty: ["moderate", "difficult"],
   season: ["monsoon"],
   month: ["july", "august", "september"],
@@ -4485,8 +4488,8 @@ questions: [
 {
     id: "buran-ghati-trek",
     name: "Buran Ghati Trek",
-    tags: ["intermediate", "pass", "crossover", "lake", "glacier", "valley"], 
-    difficulty: ["moderate"],
+    tags: ["intermediate", "pro", "pass", "crossover", "lake", "glacier", "valley"], 
+    difficulty: ["moderate", "difficult"],
     season: ["summer", "autumn"],
     month: ["may", "june", "september", "october"],
     duration: ["6 Nights / 7 Days"],
@@ -6127,7 +6130,7 @@ The final day of the trek is a long descent back to Gangotri, retracing the same
     id: "phulara-ridge-trek",
     name: "Phulara Ridge Trek",
     tags: ["beginner", "ridge", "wildlife-sanctuary", "offbeat"],
-    difficulty: ["easy"],
+    difficulty: ["moderate"],
     season: ["summer", "autumn"],
     month: ["may", "june", "september", "october", "november"],
     duration: ["5 Nights / 6 Days"],
@@ -6155,7 +6158,7 @@ The final day of the trek is a long descent back to Gangotri, retracing the same
     overview: {
       facts: [
         { emoji: "⏳", label: "Trek Duration", value: "5 Nights / 6 Days" },
-        { emoji: "⚡", label: "Trek Grade", value: "Easy / Moderate" },
+        { emoji: "⚡", label: "Trek Grade", value: "Moderate" },
         { emoji: "🏔️", label: "Max Altitude", value: "12,150 ft (3,700 m)" },
         { emoji: "⚡", label: "Trek Distance", value: "30 Km" },
         { emoji: "🌤️", label: "Best Time", value: "April-May & September-November" },
@@ -7063,7 +7066,7 @@ departureMode: "fixed",
   //{ label: "19 Oct - 23 Oct", start: "2026-10-19", end: "2026-10-23" },
   //{ label: "02 Nov - 06 Nov", start: "2026-11-02", end: "2026-11-06" },
   //{ label: "16 Nov - 20 Nov", start: "2026-11-16", end: "2026-11-20" },
-  { label: "30 Nov - 04 Dec", start: "2026-11-30", end: "2026-12-04" },
+  //{ label: "30 Nov - 04 Dec", start: "2026-11-30", end: "2026-12-04" },
   { label: "14 Dec - 18 Dec", start: "2026-12-14", end: "2026-12-18" },
   { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
   { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
@@ -7086,7 +7089,7 @@ departureMode: "fixed",
 
 confirmedDepartures: [
   {
-    date: "2026-11-30",
+    date: "2026-12-14",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -8467,7 +8470,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
   //{ label: "19 Oct - 21 Oct", start: "2026-10-19", end: "2026-10-21" },
   //{ label: "02 Nov - 04 Nov", start: "2026-11-02", end: "2026-11-04" },
   //{ label: "16 Nov - 18 Nov", start: "2026-11-16", end: "2026-11-18" },
-  { label: "30 Nov - 02 Dec", start: "2026-11-30", end: "2026-12-02" },
+  //{ label: "30 Nov - 02 Dec", start: "2026-11-30", end: "2026-12-02" },
   { label: "14 Dec - 16 Dec", start: "2026-12-14", end: "2026-12-16" },
   { label: "28 Dec - 30 Dec", start: "2026-12-28", end: "2026-12-30" },
   { label: "11 Jan - 13 Jan", start: "2027-01-11", end: "2027-01-13" },
@@ -8482,7 +8485,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
 
 confirmedDepartures: [
   {
-    date: "2026-11-30",
+    date: "2026-12-14",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -10479,7 +10482,7 @@ Because in the Himalayas, the best experiences are rarely the ones that are plan
   id: "ranthan-kharak-trek",
   name: "Ranthan Kharak Trek",
   tags: ["beginner", "intermediate", "ridge", "offbeat"],
-  difficulty: ["easy", "moderate"],
+  difficulty: ["moderate"],
   season: ["spring", "summer", "autumn"],
   month: ["march", "april", "may", "june", "september", "october", "november"],
   region: "uttarakhand-kumaon",
@@ -10530,7 +10533,7 @@ Because in the Himalayas, the best experiences are rarely the ones that are plan
   overview: {
     facts: [
       { emoji: "⏳", label: "Trek Duration", value: "6 Nights / 7 Days" },
-      { emoji: "⚡", label: "Trek Grade", value: "Easy / Moderate" },
+      { emoji: "⚡", label: "Trek Grade", value: "Moderate" },
       { emoji: "🏔️", label: "Max Altitude", value: "Approx. 3,700 m (12,140 ft)" },
       { emoji: "⚡", label: "Trek Distance", value: "40–45 Km (approx.)" },
       { emoji: "🌤️", label: "Best Time", value: "March–June, September–November" },
@@ -11644,11 +11647,11 @@ waypoints: [
   {
     id: "goechala-trek",
     name: "Goechala Trek",
-    tags: ["pro", "lake", "glacier", "valley", "national-park"],
-    difficulty: ["difficult"],
+    tags: ["intermediate", "pro", "lake", "glacier", "valley", "national-park"],
+    difficulty: ["moderate", "difficult"],
     season: ["spring", "summer", "autumn"],
     month: ["march", "april", "may", "september", "october", "november", "december"],
-    duration: ["9 Nights / 10 Days"],
+    duration: ["8 Nights / 9 Days"],
     region: "sikkim-darjeeling",
     coordinates: [
   [27.372351762941747, 88.22307482186301], // Yuksom (start)
@@ -11712,8 +11715,8 @@ waypoints: [
 
     overview: {
       facts: [
-        { emoji: "⏳", label: "Trek Duration", value: "9 Nights / 10 Days" },
-        { emoji: "⚡", label: "Trek Grade", value: "Difficult" },
+        { emoji: "⏳", label: "Trek Duration", value: "8 Nights / 9 Days" },
+        { emoji: "⚡", label: "Trek Grade", value: "Moderate/Difficult" },
         { emoji: "🏔️", label: "Max Altitude", value: "15,200 ft (Goechala Viewpoint-1)" },
         { emoji: "⚡", label: "Trek Distance", value: "≈85 Km" },
         { emoji: "🌤️", label: "Best Time", value: "March-June & September-November" },
@@ -11736,7 +11739,7 @@ waypoints: [
 <br>For many, Goecha La is not just a trek — it is a pilgrimage to the throne of Kangchendzonga. A journey of scale, silence, perseverance, and pure Himalayan drama that stays etched in memory long after the trail ends.`    },
 
 departureMode: "fixed",
-    price: 21900,
+    price: 24900,
     priceNote: "* Yuksom to Yuksom",
     addons: {
       transport: 5000, 
@@ -11797,27 +11800,22 @@ departureMode: "fixed",
     details: "<strong>• Trek: ~10 km | 6–8 hrs.</strong><br>•Wake up early at Dzongri campsite to start a truly unforgettable day. Your morning begins with a short trek to Dzongri Top, just about an hour from camp. By sunrise, you’ll reach the top and witness the majestic Himalayas bathed in soft morning light. Kangchendzonga, Pandim, Kabru North & South, Kokthang, and other towering peaks glow golden as the first rays hit the snow, while colorful Tibetan prayer flags flutter in the wind. Take your time to capture photographs, soak in the panoramic views, and savor this magical Himalayan moment before heading back down to Dzongri for a hearty breakfast.<br>After refueling, continue your trek toward Thansing, passing through the open meadows and alpine thickets that make this trail so scenic. The path takes you through wide, rolling Dzongri meadows, where clouds often drift across the mountains, creating a constantly shifting and dreamlike landscape. Moving ahead, the trail enters high-altitude rhododendron and oak forests, where the chirping of birds and rustling leaves provide a peaceful soundtrack to your trek.<br>At the end of the Dzongri meadows, a steep and extended zigzag descent leads to Kokchurang, a small hut and rest point for trekkers at the Prek Chhu riverbed, a place staight out of a storybook. Take a short break here, hydrate, and enjoy a quick snack. From Kokchurang, the trail gradually descends through lush forests, crossing a small river bridge across the Prek Chhu river. On the other side of the river, gentle climbs and open clearings continue to greet you as the landscape transitions from dense woodland to expansive meadows.<br>Finally, the trail opens into the Thansing campsite, nestled at the base of Mt. Tenzing Khang. The close-up views of the surrounding snow-capped peaks are spectacular — on clear days, you can admire the shoulder of Khanchenjunga and the towering Pandim Peak. Once at camp, enjoy a hot lunch and spend the rest of the day relaxing. Layer up as temperatures can drop sharply, especially in the evening. Take short walks around the campsite, capture the stunning scenery, and savor the serene alpine atmosphere.<br>By nightfall, retreat to your tent for a warm meal and a good rest, preparing your body and mind for the adventures that lie ahead. This day combines the thrill of a high-altitude sunrise, panoramic Himalayan views, and a rewarding trek to a stunning campsite — all in one memorable stretch."
   },
   {
-    day: 6,
-    title: "Thansing to Lamuney (4,180 m / 13,700 ft)",
-    details: "<strong>• Trek: ~4 km | 2–3 hrs (short day with important acclimatisation emphasis).</strong><br>• Today offers a break from the tougher sections of the Goechala trek, as you move from Thansing to Lamuney. The trail is short and mostly level, giving your legs a chance to recover while letting you fully enjoy the stunning landscapes around you. After a relaxed breakfast, you’ll start walking through wide, open meadows dotted with wildflowers and gentle streams. The path meanders through the valley, with the snow-capped peaks of Khanchendzonga and its neighboring giants keeping you company along the way.<br>The walk to Lamuney takes around three hours, giving you plenty of time to soak in the serenity and snap photos of the expansive pastures. Once at the campsite, settle into the calm environment, enjoy a hot lunch, and take short walks along the riverside or across the meadows. The quiet of the mountains and the flowing Prek Chu River creates the perfect setting to unwind and reflect on the trek so far.<br>In the evening, your guides will gather everyone for a briefing about the next day — the Goechala Summit. They’ll outline the route, share practical tips, and answer questions to ensure you’re prepared for the most challenging and rewarding day of the trek.<br>As night descends, watch the stars fill the sky above Lamuney, a breathtaking backdrop that reminds you how remote and magical these mountains are. With an early start tomorrow, it’s the perfect opportunity to rest well and recharge for the adventure ahead."
-  },
+  day: 6,
+  title: "Thansing to Goecha La Viewpoint 1 (4,940 m / 16,200 ft) and Return to Thansing/Kokchurang",
+  details: "<strong>• Trek: Long summit day | Start pre-dawn with headlamps.</strong><br>• Today is the highlight of your Goechala trek — a demanding day of challenge, awe and unforgettable mountain vistas. You’ll begin well before dawn, so an early wake-up is essential. Pack your bags the previous evening and keep everything ready, allowing you to start without delay.<br><br>Leaving Thansing in the darkness, you begin walking towards Lamuney along a mostly level trail that follows the valley. The landscape here is magnificent, even when hidden in the darkness. On your left, Mount Pandim rises dramatically from its very foot all the way to its summit. On your right, towering mountain ridges stand like giants above the valley, while the Prek Chu River silently roars downhill beneath them. Ahead lies the mighty Kangchendzonga.<br><br>The trail is rocky but well-trodden, with small and large boulders scattered across the path. Several streams cross your way, carrying water downstream from the snowy peaks of Pandim and its neighbouring mountains. As you walk in the dark, stay close to your guide and fellow team members. The meadows surrounding this trail are rich in medicinal herbs and fall within an area protected by the National Park authorities.<br><br>After approximately an hour, you’ll know you are approaching Lamuney when large boulders begin to surround the trail. From here, the path starts climbing. The initial section is steep and increasingly rocky. Although the trail is visible, navigating it in the darkness can be difficult, so stay with your guide and team members. After another 40 minutes or so, the climb gradually eases and you reach Samiti Lake.<br><br>Take a brief rest here and catch your breath, but avoid staying too long. It is extremely cold at this altitude, and you need to preserve your body heat. Start moving again before your body cools down. Initially, the trail follows the left bank of the lake on relatively level ground. Once you cross the lake, the path begins climbing again. The gradient is not particularly steep, but the altitude makes every step feel more demanding.<br><br>As you gradually climb higher, the first morning light begins revealing the snow-covered peaks all around you. Pandim remains on your left, while the mighty ranges of Kangchendzonga rise high on your right. Reaching the upper end of the valley brings you to a ridge that connects the trail with a lateral moraine. Below, a receding glacier displays its rugged features, including moraines and crevasses. Above it, snowy ridges rise through rocky and icy faces towards the summits of several peaks in the Kangchendzonga range.<br><br>In front of you, Kangchendzonga itself comes into view, its massive south-western face extending towards the east. The mountain is immense, both in its mass and its length. Pandim stands prominently to your right. The viewpoint is marked by large boulders and fluttering prayer flags, a fitting place to pause and take in the extraordinary landscape. The cold here can be severe, particularly on a windy morning, so keep yourself properly covered.<br><br>Then comes the moment you have walked through the darkness to witness. As the first rays of sunlight touch the summit of Kangchendzonga and its neighbouring snow peaks, they turn golden almost instantly. It is a sight to behold — one that stays with you for a lifetime. As the sun climbs higher, the golden peaks gradually return to their brilliant white, while the warmth reaching your body brings welcome relief from the cold.<br><br>After spending time at the viewpoint, begin your descent along the same trail. The terrain has several ridges connecting with the lateral moraine you climbed earlier, and it is easy to mistake one for another while finding your way down. Be careful and follow your lead guide and team members throughout the descent.<br><br>As you descend, you’ll get a bird’s-eye view of Samiti Lake and its striking turquoise-blue waters. Further down, the trail eventually brings you right alongside the lake's banks. Take a moment to rest, breathe in the fresh mountain air and absorb the beauty of this extraordinary place. You may even spot mountain goats, or bharals, in the surrounding terrain. Enjoy the quiet, windy atmosphere as the sunlight gradually warms the landscape before you begin retracing your steps towards Thansing.<br><br>In the morning, strong, cold winds often blow up the valley towards the mountains as the slopes begin to warm. You’ll face these winds head-on while returning. But now, in daylight, you can finally see the magnificent valley you crossed in darkness earlier that morning. Follow the same trail back through Lamuney and continue towards Thansing.<br><br>Have lunch as soon as you reach Thansing. Depending on the group's physical condition and the day's progress, you may stay here for the night or continue approximately 3 km downhill to Kokchurang, set beside the Prek Chu River and surrounded by forest. It is another campsite worth experiencing. There is also a hut here, and your guide may be able to arrange permission for the group to stay inside its warmth instead of pitching tents. Staying at Kokchurang has an additional advantage: it makes the following day's trek shorter."
+},
   {
     day: 7,
-    title: "Lamuney to Goecha La Viewpoint 1 (4,940 m / 16,200 ft) and return to Thansing/Kokchurang",
-    details: "<strong>• Trek: ~12–13 km round trip | 8–10 hrs (start pre-dawn with headlamps).</strong><br>• Today is the highlight of your Goechala trek, a day of challenge, awe, and unforgettable mountain vistas. You’ll start before dawn, so an early wake-up is essential. As you step onto the trail in the soft pre-dawn light, the Himalayas slowly come alive around you. Packing your bags the night before will make it easy to move quickly once you return, allowing for lunch and a descent to Thangsing or Kokchurang without any rush.<br>The trek begins with a steady climb over rocky moraines, gradually winding toward Samiti Lake. Since it will still be dark when you start, the lake’s beauty will remain hidden for a while, but the anticipation builds as you trek upward. From here, the trail ascends further, narrowing as it hugs the ridge, leading to the Goechala Viewpoint. Headlamps will guide you along this part of the trail, ensuring safe steps on the rocky path.<br>Reaching the Goechala Viewpoint at sunrise is nothing short of magical. Before you, the towering peaks of Kangchendzonga, Pandim, and Tenzing Khang glow golden as the first light of morning spreads across the Himalayas. The sheer scale and proximity of these giants leave trekkers speechless, and the panorama stretching from snow-covered ridges to distant valleys makes every step of the early climb worthwhile. This moment, standing above the world with the crisp mountain air around you, is one of the most memorable experiences of the trek.<br>After lingering to take in the sweeping vistas, you’ll begin your descent. A short walk brings you to Samiti Lake, where the still waters mirror the surrounding mountains in perfect clarity. Take time to explore the lakeshore, capture photos, and enjoy the serene ambiance before heading back to Lamuney for a hot, satisfying lunch.<br>Depending on the weather and energy levels, you’ll continue your descent to either Thangsing or Kokchurang, retracing some of the trail you covered earlier in the trek. Once you arrive at your campsite, relax in your tent, enjoy a warm meal, and soak in the sense of accomplishment after conquering one of the most stunning viewpoints of the Indian Himalayas."
+    title: "Thansing/Kokchurang to Tshoka",
+    details: "<strong>• Trek: ~12–15 km | 6–7 hrs (long descent day).</strong><br>• Today marks your descent toward Tshoka, giving your legs a mix of gentle climbs and easy downhill stretches through some of the trek’s most enchanting forests. Start your morning at the campsite with a wholesome breakfast, soaking in the fresh mountain air and panoramic surroundings before setting off.<br>Instead of retracing your earlier route, today you’ll follow a different trail from Kokchurang. The path winds through dense, verdant forests where only a single hiker can walk at a time. Tall rhododendrons, pines, and other Himalayan trees flank the trail, creating a serene canopy overhead. If trekking during spring, bursts of red and pink rhododendron flowers add vibrant color to your walk, making the forest feel almost magical.<br>The trail is mostly straightforward but requires attention, especially on steeper sections where the ground can be slippery. Move steadily, breathe in the crisp mountain air, and take time to enjoy the tranquility and natural beauty around you.<br>After about 4–5 hours of trekking, you’ll reach Phedang, your first rest stop of the day. Here, you can pause for a packed lunch while the cool breeze and gentle sounds of the forest refresh you. Re-energized, you’ll continue descending through thick rhododendron groves, following the familiar trail toward Tshoka. The latter part of the trek is gentler, offering a pleasant walk as the forest gradually opens to reveal distant Himalayan peaks.<br>Upon reaching Tshoka, settle into your campsite for the evening. Enjoy a warm meal, reflect on the day’s journey, and rest well — tomorrow will take you further down the trail as the trek winds toward its conclusion."
   },
   {
     day: 8,
-    title: "Thansing/Kokchurang to Tshoka",
-    details: "<strong>• Trek: ~15–16 km | 6–7 hrs (long descent day).</strong><br>• Today marks your descent toward Tshoka, giving your legs a mix of gentle climbs and easy downhill stretches through some of the trek’s most enchanting forests. Start your morning at the campsite with a wholesome breakfast, soaking in the fresh mountain air and panoramic surroundings before setting off.<br>Instead of retracing your earlier route, today you’ll follow a different trail from Kokchurang. The path winds through dense, verdant forests where only a single hiker can walk at a time. Tall rhododendrons, pines, and other Himalayan trees flank the trail, creating a serene canopy overhead. If trekking during spring, bursts of red and pink rhododendron flowers add vibrant color to your walk, making the forest feel almost magical.<br>The trail is mostly straightforward but requires attention, especially on steeper sections where the ground can be slippery. Move steadily, breathe in the crisp mountain air, and take time to enjoy the tranquility and natural beauty around you.<br>After about 4–5 hours of trekking, you’ll reach Phedang, your first rest stop of the day. Here, you can pause for a packed lunch while the cool breeze and gentle sounds of the forest refresh you. Re-energized, you’ll continue descending through thick rhododendron groves, following the familiar trail toward Tshoka. The latter part of the trek is gentler, offering a pleasant walk as the forest gradually opens to reveal distant Himalayan peaks.<br>Upon reaching Tshoka, settle into your campsite for the evening. Enjoy a warm meal, reflect on the day’s journey, and rest well — tomorrow will take you further down the trail as the trek winds toward its conclusion."
-  },
-  {
-    day: 9,
     title: "Tshoka to Yuksom",
     details: "<strong>• Trek: ~14 km | 5–6 hrs (final trekking day).</strong><br>• Your final day of the Goechala Trek takes you back to Yuksom, retracing the scenic trails along the Prek Chu River, through Bakhim and Sachen. Wake up early and enjoy a hearty breakfast at the campsite, preparing for a mostly downhill journey that still promises stunning forested landscapes and river views.<br>The trail is gentle and serene, letting you soak in the last moments of the Himalayas’ tranquility. Along the way, you’ll cross the three iconic iron bridges once more, pass through the quiet hamlets of Bakhim and Sachen, and witness the peaceful rhythm of mountain life. While the descent is easier than climbing, take care on steeper sections to avoid putting too much strain on your knees. Maintain a steady pace and pause whenever you want to capture the surrounding beauty.<br>As you approach Yuksom, a short uphill stretch signals the final push back to civilization. Soon, the familiar sights of the town greet you, along with the return of mobile connectivity. Take some time to explore Yuksom’s rich history and culture. Wander through its quaint streets, visit local monasteries, browse handicraft shops, or simply soak in the welcoming atmosphere.<br>Once you arrive at your guesthouse, enjoy a wholesome meal and reflect on the incredible journey you’ve just completed. This is a day to relax, celebrate your achievement, and take in the memories of a trek that will stay with you forever."
   },
   {
-    day: 10,
+    day: 9,
     title: "Departure from Yuksom to NJP/Bagdogra",
     details: "<strong>• Departure day.</strong><br>• Your Goechala journey comes to an end today. If transport is booked with us, your vehicle will be waiting for pickup early in the morning for your drop to NJP/Bagdogra."
   },
@@ -12292,7 +12290,7 @@ The Dzongri Trek is one of the most rewarding journeys into the Eastern Himalaya
     "wildlife-sanctuary",
   ],
 
-  difficulty: ["Easy", "Moderate"],
+  difficulty: ["Moderate"],
   season: ["Spring", "Autumn", "Winter"],
   month: [
     "March",
@@ -12398,7 +12396,7 @@ heroImage:
   overview: {
 facts: [
       { emoji: "⏳", label: "Trek Duration", value: "6 Nights / 7 Days" },
-      { emoji: "⚡", label: "Trek Grade", value: "Easy to Moderate" },
+      { emoji: "⚡", label: "Trek Grade", value: "Moderate" },
       { emoji: "🏔️", label: "Max Altitude", value: "≈3710 m (Singalila Pass)" },
       { emoji: "⚡", label: "Trek Distance", value: "≈52 km" },
       { emoji: "🌤️", label: "Best Time", value: "Spring, Autumn, & Winter" },
@@ -12863,7 +12861,7 @@ departureMode: "on-request",
     "offbeat",
   ],
 
-  difficulty: ["difficult"],
+  difficulty: ["moderate", "difficult"],
   season: ["autumn", "spring", "summer"],
   month: [
     "october", "november", "march", "april", "may"
@@ -12945,7 +12943,7 @@ departureMode: "on-request",
   overview: {
     facts: [
       { emoji: "⏳", label: "Trek Duration", value: "9 Nights / 10 Days" },
-      { emoji: "⚡", label: "Trek Grade", value: "Difficult" },
+      { emoji: "⚡", label: "Trek Grade", value: "Moderate/Difficult" },
       { emoji: "🏔️", label: "Max Altitude", value: "14,862 ft (Dafeybhir La)" },
       { emoji: "⚡", label: "Trek Distance", value: "≈50 Km" },
       { emoji: "🌤️", label: "Best Time", value: "March – May & September – November"  },
