@@ -617,7 +617,7 @@ From lush hidden valleys and alpine grazing grounds to barren mountains, crystal
     addons: {
       transport: null,
       transportNote: "* Trekkers can request transport arrangements from Leh airport to hotel and drop. Transport will be organized on the spot, and costs are to be shared by trekkers directly.",
-      offloadingbag: 7000,
+      offloadingbag: 5000,
       offloadingNote: "* Maximum weight 9kg/bag"
     },
 
