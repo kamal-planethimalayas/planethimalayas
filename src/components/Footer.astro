@@ -85,7 +85,15 @@ import "../styles/global.css";
     </div>
 
     <div class="footer-home">
-      <p><a href="/" class="footer-brand">Planet</span><span class="brand-himalayas">himalayas</span></a></p>
+      <p><a href="/" aria-label="Planethimalayas homepage" class="brand-logo-wrapper">
+    <img
+      src="/images/main/brand-logo.png"
+      alt="Planethimalayas"
+      class="logo"
+    />
+
+    <span class="tagline">MORE THAN JUST A TREK</span>
+  </a></p>
       <p class="footer-address">
         <strong>Official Address:</strong>Purulia (West Bengal)
       </p>
@@ -205,6 +213,38 @@ import "../styles/global.css";
   padding-bottom: 2rem;
   font-size: 0.9rem;
   color: #666;
+}
+
+/* Logo wrapper */
+.footer-home .brand-logo-wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* Logo */
+.footer-home .logo {
+  width: 260px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Tagline */
+.footer-home .tagline {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 2px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #333;
+
+  white-space: nowrap;
 }
 
 .footer-brand {
