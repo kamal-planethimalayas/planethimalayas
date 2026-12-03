@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import Layout from "../layouts/Layout.astro";
 import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
+import Testimonials from "../components/Testimonials.jsx";
 ---
 
 <Layout>
@@ -52,7 +53,12 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
       </p>
     </div>
   </div>
+
 </section>
+
+<div class="container">
+  <Testimonials client:load />
+</div>
 
     <style>
         /* General container */
@@ -87,12 +93,6 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
     rgba(0, 0, 0, 0.45),
     rgba(0, 0, 0, 0.45)
   );
-}
-
-.why-hero .container {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;   /* vertical center inside container */
 }
 
 .why-hero h1 {
@@ -132,13 +132,12 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
 /* OUR EXPERIENCE SECTION */
 .why-experience-section {
   background: #fafafa;
-  padding: 1rem 1rem;
 }
 
 .why-experience-content {
   max-width: 1200px;
   width: 100%;
-  margin: 0 auto;
+ 
 }
 
 .section-kicker {
@@ -152,14 +151,21 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
 }
 
 .why-experience-content h2 {
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 2.2rem;
-  color: #222;
-  margin: 0 0 1.8rem;
+  font-size: clamp(2.8rem, 4vw, 4.8rem);
+  line-height: 0.98;
+
+  font-weight: 500;
+  font-family: "Helvetica", sans-serif;
+  
+  text-align: left;
+  color: #111;
+  margin-bottom: 0.8rem;
 }
 
 .why-experience-content h2 span {
   color: #ff7300;
+  border-bottom: 4px solid #ff7300;
+  display: inline-block;
 }
 
 .why-experience-content p {
@@ -167,14 +173,12 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
   font-size: 1.05rem;
   line-height: 1.85;
   color: #555;
-  margin: 0 0 1.2rem;
+  margin: 0 0 1rem;
   max-width: 1200px;
 }
 
 @media (max-width: 768px) {
-  .why-experience-section {
-    padding: 3rem 1.2rem;
-  }
+  
 
   .why-experience-content h2 {
     font-size: 1.75rem;
@@ -186,5 +190,118 @@ import WhyPlanethimalayas from "../components/WhyPlanethimalayas.astro";
     line-height: 1.75;
   }
 }
+
     </style>
 </Layout>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* ===== SCOPE EVERYTHING TO TESTIMONIALS SECTION ===== */
+  const section = document.querySelector(".testimonials");
+  if (!section) return;
+
+  const row = section.querySelector("#testimonialRow");
+  const leftBtn = section.querySelector(".scroll-btn.left");
+  const rightBtn = section.querySelector(".scroll-btn.right");
+
+  if (!row || !leftBtn || !rightBtn) return;
+
+  /* ===== SCROLL FUNCTION ===== */
+  function scrollTestimonials(direction) {
+    const card = row.querySelector(".testimonial-card");
+    if (!card) return;
+
+    const gap = parseInt(getComputedStyle(row).gap) || 0;
+    const cardWidth = card.offsetWidth + gap;
+
+    row.scrollBy({
+      left: direction * cardWidth,
+      behavior: "smooth"
+    });
+
+    setTimeout(updateArrowState, 400);
+  }
+
+  /* ===== ENABLE / DISABLE ARROWS ===== */
+  function updateArrowState() {
+    const scrollLeft = Math.ceil(row.scrollLeft);
+    const maxScrollLeft = row.scrollWidth - row.clientWidth;
+
+    if (scrollLeft <= 0) {
+      leftBtn.classList.add("at-start");
+    } else {
+      leftBtn.classList.remove("at-start");
+    }
+
+    if (scrollLeft >= maxScrollLeft - 1) {
+      rightBtn.classList.add("at-end");
+    } else {
+      rightBtn.classList.remove("at-end");
+    }
+  }
+
+  /* ===== ARROW CLICK EVENTS ===== */
+  leftBtn.addEventListener("click", () => scrollTestimonials(-1));
+  rightBtn.addEventListener("click", () => scrollTestimonials(1));
+
+  /* ===== READ MORE TOGGLE ===== */
+  section.querySelectorAll(".read-more-btn").forEach(btn => {
+    btn.addEventListener("click", function () {
+      const card = btn.closest(".testimonial-card");
+      card.classList.toggle("expanded");
+      btn.textContent = card.classList.contains("expanded")
+        ? "Read Less"
+        : "Read More";
+    });
+  });
+
+  /* ===== DESKTOP DRAG SCROLL ===== */
+  let isDown = false;
+  let startX;
+  let scrollLeftStart;
+
+  row.addEventListener("mousedown", (e) => {
+    isDown = true;
+    row.classList.add("dragging");
+    startX = e.pageX - row.offsetLeft;
+    scrollLeftStart = row.scrollLeft;
+  });
+
+  row.addEventListener("mouseleave", () => {
+    isDown = false;
+    row.classList.remove("dragging");
+  });
+
+  row.addEventListener("mouseup", () => {
+    isDown = false;
+    row.classList.remove("dragging");
+    updateArrowState();
+  });
+
+  row.addEventListener("mousemove", (e) => {
+    if (!isDown) return;
+    e.preventDefault();
+    const x = e.pageX - row.offsetLeft;
+    const walk = startX - x;
+    row.scrollLeft = scrollLeftStart + walk;
+  });
+
+  /* ===== TOUCH SCROLL (MOBILE) ===== */
+  row.addEventListener("touchstart", (e) => {
+    startX = e.touches[0].pageX - row.offsetLeft;
+    scrollLeftStart = row.scrollLeft;
+  });
+
+  row.addEventListener("touchmove", (e) => {
+    const x = e.touches[0].pageX - row.offsetLeft;
+    const walk = startX - x;
+    row.scrollLeft = scrollLeftStart + walk;
+  });
+
+  row.addEventListener("touchend", updateArrowState);
+
+  /* ===== INITIAL STATE ===== */
+  updateArrowState();
+});
+</script>
