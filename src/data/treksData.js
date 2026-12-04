@@ -7246,16 +7246,35 @@ With unforgettable memories of Kuari Pass, ancient forests, alpine meadows, and 
   {
   id: "pangarchulla-peak-trek",
   name: "Pangarchulla Peak Trek",
-  tags: ["pro", "peak", "ridge", "national-park"],
-  difficulty: ["difficult"],
+  tags: ["intermediate", "pro", "peak", "ridge", "national-park"],
+  difficulty: ["moderate", "difficult"],
   season: ["spring"],
   month: ["march", "april", "may"],
   region: "uttarakhand-garhwal",
-  duration: "6 Nights / 7 Days",
+  duration: "5 Nights / 6 Days",
   coordinates: [
-    [30.5561, 79.5617], // Joshimath (base)
-    [30.48226, 79.5981], 
-    [30.4755, 79.6151], // Pangarchulla Summit
+    [30.47781033581355, 79.61398947283934], // Karchi (base)
+    [30.470619899229643, 79.60222685315787], //Akrotgetta
+    [30.460319425622924, 79.5854249355581], // Khullara
+    [30.441960358929393, 79.58068044505978], //Galgud
+    [30.424913078949462, 79.59431946858884], //Pangarchula peak
+    [30.441960358929393, 79.58068044505978], //Galgud
+    [30.457135896814574, 79.58526117159077], //Chitrakantha peak
+    [30.474410281143527, 79.5729444676882], //Tali Campsite
+    [30.5122773482309, 79.5634163174408], //Gorson Bugyal
+    [30.528877035007522, 79.56361428981154], //Auli Lake
+    [30.556485372922634, 79.5617255451804], //Joshimath
+    [30.504545203588368, 79.60620714200131], //Dhak village
+    [30.47781033581355, 79.61398947283934], // Karchi (base)
+    [30.47781033581355, 79.61398947283934], // Karchi (base)
+  ],
+  waypoints: [
+  { name: "Karchi Village (Start/End)", coords: [0.47781033581355, 79.61398947283934], type: "start/end" },
+  { name: "Khullara meadows", coords: [30.460319425622924, 79.5854249355581], type: "meadow" },
+  { name: "Pangarchula peak", coords: [30.424913078949462, 79.59431946858884], type: "peak" },
+  { name: "Tali Campsite", coords: [30.474410281143527, 79.5729444676882], type: "campsite" },
+  { name: "Gorson Bugyal", coords: [30.5122773482309, 79.5634163174408], type: "meadow" },
+  { name: "Auli Lake", coords: [30.528877035007522, 79.56361428981154], type: "lake" },
   ],
 
   heroImage: "https://res.cloudinary.com/dr44hob9b/image/upload/v1755535437/kuari-pass-view13_iafpu5.jpg",
@@ -7276,15 +7295,15 @@ With unforgettable memories of Kuari Pass, ancient forests, alpine meadows, and 
 
   overview: {
     facts: [
-      { emoji: "⏳", label: "Trek Duration", value: "6 Nights / 7 Days" },
-      { emoji: "⚡", label: "Trek Grade", value: "Difficult" },
+      { emoji: "⏳", label: "Trek Duration", value: "5 Nights / 6 Days" },
+      { emoji: "⚡", label: "Trek Grade", value: "Moderate/Difficult" },
       { emoji: "🏔️", label: "Max Altitude", value: "14,700 ft (Pangarchulla Peak)" },
       { emoji: "⚡", label: "Trek Distance", value: "28–30 Km" },
-      { emoji: "🌤️", label: "Best Time", value: "March & April" },
+      { emoji: "🌤️", label: "Best Time", value: "April & May" },
       { emoji: "🗺️", label: "Region", value: "Garhwal Himalayas, Uttarakhand" },
-      { emoji: "📍", label: "Start Point", value: "Joshimath" },
-      { emoji: "🏁", label: "End Point", value: "Joshimath" },
-      { emoji: "🧥", label: "Cloakroom Facility", value: "Not available" },
+      { emoji: "📍", label: "Start Point", value: "Karchi" },
+      { emoji: "🏁", label: "End Point", value: "Karchi" },
+      { emoji: "🧥", label: "Cloakroom Facility", value: "Available" },
     ],
     snippet: `The Pangarchulla Peak Trek is where the graceful beauty of the Kuari Pass trail meets the raw thrill of a true Himalayan summit climb. Rising high above the rolling meadows and forests of the Garhwal Himalayas, Pangarchulla offers trekkers the rare chance to stand atop a snow-covered peak while being surrounded by some of the most iconic mountains in India.
 
@@ -7303,7 +7322,7 @@ With unforgettable memories of Kuari Pass, ancient forests, alpine meadows, and 
 
 departureMode: "fixed",
   price: 13400,
-  priceNote: "* Joshimath to Joshimath",
+  priceNote: "* Karchi to Karchi",
   addons: {
     transport: 6000,
     offloadingbag: 1500,
@@ -7311,7 +7330,7 @@ departureMode: "fixed",
     offloadingNote: "* Maximum weight 9kg/bag"
   },
 
-  inclusionsNote: "🍽️ All Meals – From packed lunch on Day 2 to packed lunch on Day 6",
+  inclusionsNote: "🍽️ All Meals – From dinner on Day 1 to dinnre on Day 5 ",
 
   dates: [   
 
@@ -7328,36 +7347,73 @@ departureMode: "fixed",
   ],
 
  itinerary: [
-{
-day: 1,
-title: "Reach Joshimath (6,700 ft) | Drive distance: 250 km / 10–11 hrs.",
-details: "• Arrive at Joshimath via the scenic Badrinath highway, tracing the course of the Alaknanda River through deep valleys and sacred confluences. This long yet beautiful drive sets the tone for the adventure ahead. Snow peaks begin appearing as you near Joshimath, reminding you that higher challenges await. Overnight stay in a guesthouse for rest and acclimatization."
-},
-{
-day: 2,
-title: "Drive from Joshimath to Tugashi (8,000 ft) → Trek to Guling (9,400 ft) | Drive 15 km | Trek 3 km / 2–3 hrs.",
-details: "• A short drive brings you to Tugashi village, where the trek begins. The trail climbs steadily past terraced farms and into open meadows, with sweeping views of the Dhauli Ganga valley. As you gain height, Dronagiri Peak emerges dramatically across the horizon. By evening, reach the Guling campsite, surrounded by quiet forests and expansive mountain views — your first true night in the wilderness."
-},
-{
-day: 3,
-title: "Guling to Khullara (11,070 ft) | Trek 6 km / 5 hrs.",
-details: "• Today’s trek winds through dense oak and rhododendron forests, gradually gaining altitude. The trail alternates between gentle ascents and short steep sections, keeping the walk engaging. As trees thin out, wide alpine clearings appear, offering striking views of Nanda Devi, Kamet, and Hathi–Ghodi. Khullara sits in an open bowl of mountains — a crucial campsite for acclimatization before the summit attempt."
-},
-{
-day: 4,
-title: "Khullara to Kuari Pass (12,516 ft) and back — Acclimatization Day | Trek 10–11 km / 6–7 hrs.",
-details: "• Today is a vital acclimatization and preparation day before the summit push. The trail climbs steadily from Khullara toward the legendary Kuari Pass, following the historic Lord Curzon ridge. As you gain height, the views expand dramatically — Chaukhamba, Neelkanth, Dronagiri, Kamet, Hathi–Ghodi, and distant Nanda Devi dominate the skyline. The ridge walk offers an exhilarating preview of high-altitude exposure without the physical strain of a summit climb. After spending time at Kuari Pass and allowing your body to adapt to thinner air, retrace your steps back to Khullara. This day plays a crucial role in improving summit success and safety."
-},
-{
-day: 5,
-title: "Khullara to Pangarchulla Peak (14,700 ft) and back | Trek 10–12 km / 8–9 hrs.",
-details: "• Summit day begins early, often before dawn. The trail climbs steeply above Khullara, quickly leaving vegetation behind and entering a stark alpine landscape. The ascent is sustained and demanding, requiring steady pacing and mental focus. As altitude is gained, the Himalayan panorama unfolds in full force — Nanda Devi, Chaukhamba, Kamet, Nilkanth, Dronagiri, Trishul, and surrounding peaks rise in every direction. Reaching the summit of Pangarchulla is a moment of pure achievement. After spending time at the top, descend carefully back to Khullara for a well-earned rest."
-},
-{
-day: 6,
-title: "Khullara to Tugashi via Guling → Drive to Joshimath | Trek 9–10 km / 5–6 hrs.",
-details: "• Begin the descent through familiar forests and open meadows, retracing your path via Guling back to Tugashi village. The walk down is relaxed and reflective, offering time to absorb the experience of the summit climb. From Tugashi, drive back to Joshimath, marking the end of a demanding, immersive, and deeply fulfilling Himalayan expedition."
-}
+  {
+    day: 1,
+    title: "Rishikesh to Karchi Village (7,800 ft)",
+    details:
+      "<strong>• Drive Distance: 255 km | Duration: 10–11 hrs.</strong><br><br>\
+Your journey into the Garhwal Himalayas begins with a scenic drive from Rishikesh to the peaceful mountain village of Karchi (7,800 ft), the starting point of your Pangarchulla Peak expedition. The route follows the picturesque Badrinath Highway, tracing the course of the Alaknanda River through deep valleys, towering cliffs and charming Himalayan settlements.<br><br>\
+Along the way, you pass through the sacred river confluences of Devprayag, Rudraprayag, Karnaprayag and Nandaprayag, where mighty Himalayan rivers meet amidst dramatic mountain landscapes. Each Prayag carries its own religious significance and offers a beautiful glimpse into the cultural and spiritual heritage of Uttarakhand.<br><br>\
+As the road climbs deeper into the Garhwal region, terraced fields, dense forests, hanging bridges and cascading streams accompany you throughout the journey. Gradually, the imposing Himalayan peaks begin to emerge on the horizon, with Dronagiri standing out as you approach the Joshimath region.<br><br>\
+By evening, arrive at Karchi village and settle into a comfortable homestay. Enjoy a warm home-cooked dinner, meet your trek team and attend a briefing about the route, equipment and challenges ahead. Rest well before beginning your ascent into the mountains the following morning."
+  },
+
+  {
+    day: 2,
+    title: "Karchi (7,800 ft) to Khullara (11,000 ft) via Akrotghetta (9,250 ft)",
+    details:
+      "<strong>• Trek Distance: 6 km | Duration: 5–6 hrs.</strong><br><br>\
+After breakfast, begin your ascent from Karchi village, following a gradually climbing trail through terraced fields before entering beautiful forests of oak and rhododendron. The trail gains altitude steadily, with occasional openings in the forest revealing sweeping views across the Dhauli Ganga valley.<br><br>\
+Your first major halt is Akrotghetta (9,250 ft), a picturesque meadow surrounded by forests and one of the finest viewpoints along this trail. Here, the magnificent Dronagiri, Hathi Parvat, Gauri Parvat and Brahmal Peak begin to dominate the skyline, offering a wonderful introduction to the mountain landscapes that lie ahead.<br><br>\
+Beyond Akrotghetta, the trail continues through enchanting forests, where birdsong and seasonal vegetation accompany your climb. As you gain elevation, the forest gradually gives way to open clearings and alpine landscapes, signalling your approach to the higher reaches of the trek.<br><br>\
+By afternoon, reach the peaceful campsite at Khullara (11,000 ft), nestled amidst beautiful mountain slopes and open meadows. The campsite offers spectacular views of the surrounding Himalayan giants, making it an ideal place to rest and prepare for the days ahead. Enjoy a warm meal and a restful evening at camp."
+  },
+
+  {
+    day: 3,
+    title: "Khullara (11,000 ft) to Kuari Pass (12,516 ft) and Back — Acclimatisation Day",
+    details:
+      "<strong>• Trek Distance: 10–11 km | Duration: 6–7 hrs.</strong><br><br>\
+Today is an important acclimatisation and preparation day before your attempt on Pangarchulla Peak. After breakfast, set out from Khullara towards the legendary Kuari Pass, following sections of the historic Lord Curzon Trail. The route gradually climbs above the tree line, opening up to expansive alpine slopes and spectacular mountain scenery.<br><br>\
+As you gain altitude, the Himalayan panorama becomes increasingly impressive. The towering faces of Nanda Devi, Dronagiri, Kamet, Chaukhamba, Neelkanth, Trishul and Hathi–Ghodi rise across the horizon, creating one of the most remarkable mountain vistas in the Garhwal Himalayas.<br><br>\
+Reach Kuari Pass (12,516 ft), a celebrated viewpoint known for its sweeping views of the Greater Himalayan range. Spend some time taking in the landscape before retracing your steps towards Khullara.<br><br>\
+Beyond the spectacular scenery, today's hike serves an important purpose. Gaining altitude and returning to a lower campsite gives your body valuable exposure to thinner air while allowing the trek team to assess your fitness, acclimatisation and readiness for the summit attempt. Your trek leader will also use the day to brief you on the technical demands of the upcoming climb, including snow conditions, equipment and mountain safety.<br><br>\
+Return to Khullara by afternoon, enjoy a warm meal and get adequate rest. An early night is essential before tomorrow's demanding summit expedition."
+  },
+
+  {
+    day: 4,
+    title: "Khullara (11,000 ft) to Pangarchulla Peak (14,700 ft) → Tali (11,000 ft)",
+    details:
+      "<strong>• Summit Day | Trek Distance and Duration: Subject to the confirmed summit-to-Tali route and prevailing snow conditions.</strong><br><br>\
+Today is the defining challenge of your Pangarchulla Peak expedition. Begin well before sunrise, when the mountain slopes are still covered in darkness and the crisp Himalayan air makes every step feel sharper. After an early start from Khullara, begin the demanding ascent towards Pangarchulla Peak (14,700 ft).<br><br>\
+The trail climbs steadily through the upper alpine slopes, gradually leaving the familiar meadows behind. Depending on the season and snow conditions, sections of the ascent may involve steep snow slopes, loose boulders and exposed mountain ridges. The climb demands endurance, careful footwork and a steady pace, with your trek leader guiding the group through the changing terrain.<br><br>\
+As you gain height, the surrounding Himalayan panorama unfolds in magnificent scale. Nanda Devi, Kamet, Chaukhamba, Neelkanth, Dronagiri, Trishul and the neighbouring peaks rise across the horizon, creating an extraordinary setting for the summit attempt.<br><br>\
+Reaching Pangarchulla Peak is a moment of immense achievement. Standing at approximately 14,700 ft, take in the vast mountain landscape and the sense of accomplishment that comes with reaching the summit after a demanding climb.<br><br>\
+After spending time at the summit, begin your descent along the designated route towards Tali (11,000 ft). The descent requires particular care, especially across snow-covered and uneven sections. As the trail gradually loses elevation, the stark alpine landscape gives way to forested slopes and the quieter surroundings of Tali.<br><br>\
+Arrive at the Tali campsite for a well-earned rest after an exceptionally demanding day in the mountains. Enjoy a warm dinner and settle in for the night, carrying with you the memory of standing atop Pangarchulla."
+  },
+
+  {
+    day: 5,
+    title: "Tali (11,000 ft) to Auli (9,400 ft) via Gorson Bugyal → Drive to Karchi",
+    details:
+      "<strong>• Trek Distance: 8 km | Duration: 5–6 hrs.</strong><br><br>\
+After the demanding summit expedition, today's trail offers a beautiful change of pace as you descend from Tali towards Auli through the enchanting Gorson Bugyal. Begin with a pleasant walk through forested stretches before emerging into vast alpine meadows, where rolling grasslands and sweeping mountain views create a memorable final day on the trail.<br><br>\
+Gorson Bugyal is among the most beautiful high-altitude meadows in Uttarakhand. During the warmer months, its expansive grasslands turn lush green, while winter and early spring often transform the landscape into a beautiful expanse of snow. Throughout the descent, enjoy magnificent views of Nanda Devi, Dronagiri, Hathi Parvat and the surrounding Himalayan ranges.<br><br>\
+The trail gradually leads towards Auli (9,400 ft), a renowned Himalayan destination celebrated for its ski slopes and spectacular mountain setting. Upon reaching Auli, your trekking journey comes to an end.<br><br>\
+From Auli, board your vehicle for the drive back to Karchi village. After several days in the mountains, enjoy a comfortable evening at your homestay, a warm meal and some well-deserved rest."
+  },
+
+  {
+    day: 6,
+    title: "Karchi Village to Rishikesh",
+    details:
+      "<strong>• Drive Distance: 255 km | Duration: 10–11 hrs.</strong><br><br>\
+After breakfast, bid farewell to the mountains and begin your return journey to Rishikesh. The drive once again follows the beautiful Alaknanda valley, passing through charming mountain settlements, dramatic river gorges and the sacred confluences of the Panch Prayag.<br><br>\
+As the road gradually descends towards the plains, take a moment to look back on the journey you have completed — from the quiet forests and alpine meadows of Khullara to the spectacular heights of Kuari Pass and the summit of Pangarchulla Peak.<br><br>\
+Arrive in Rishikesh by evening, marking the completion of your six-day Himalayan expedition. You leave with memories of magnificent mountain landscapes, challenging trails and the unforgettable experience of standing atop Pangarchulla."
+  }
 ],
 
   didYouKnow: [

@@ -3756,12 +3756,18 @@ window.addEventListener('DOMContentLoaded', () => {
 document.addEventListener("DOMContentLoaded", () => {
   const toggles = document.querySelectorAll(".itinerary-toggle");
 
-  toggles.forEach(toggle => {
-    toggle.addEventListener("click", () => {
-      const details = toggle.nextElementSibling;
-      details.classList.toggle("open");
+  toggles.forEach((toggle, index) => {
+    const details = toggle.nextElementSibling;
+    const arrow = toggle.querySelector(".arrow");
 
-      const arrow = toggle.querySelector(".arrow");
+    // Keep Day 1 expanded by default
+    if (index === 0) {
+      details.classList.add("open");
+      arrow.classList.add("rotate");
+    }
+
+    toggle.addEventListener("click", () => {
+      details.classList.toggle("open");
       arrow.classList.toggle("rotate");
     });
   });
