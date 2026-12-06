@@ -4832,7 +4832,7 @@ seo: {
     //{ label: "26 Oct - 30 Oct", start: "2026-10-26", end: "2026-10-30" },
     //{ label: "09 Nov - 13 Nov", start: "2026-11-09", end: "2026-11-13" },
     // label: "23 Nov - 27 Nov", start: "2026-11-23", end: "2026-11-27" },
-    { label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
+    //{ label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
     { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
     { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
 { label: "18 Jan - 22 Jan", start: "2027-01-18", end: "2027-01-22" },
@@ -4847,7 +4847,7 @@ seo: {
 
   confirmedDepartures: [
   {
-    date: "2026-12-07",
+    date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 6,
     status: "confirmed"
@@ -5135,9 +5135,9 @@ Carry sufficient cash, as ATMs are scarce beyond Karnaprayag and Almora. Shared 
   //{ label: "18 Oct - 23 Oct", start: "2026-10-18", end: "2026-10-23" },
   //{ label: "01 Nov - 06 Nov", start: "2026-11-01", end: "2026-11-06" },
   //{ label: "15 Nov - 20 Nov", start: "2026-11-15", end: "2026-11-20" },
-  { label: "29 Nov - 04 Dec", start: "2026-11-29", end: "2026-12-04" },
-  { label: "06 Dec - 11 Dec", start: "2026-12-06", end: "2026-12-11" },
-  { label: "13 Dec - 18 Dec", start: "2026-12-13", end: "2026-12-18" },
+  //{ label: "29 Nov - 04 Dec", start: "2026-11-29", end: "2026-12-04" },
+  //{ label: "06 Dec - 11 Dec", start: "2026-12-06", end: "2026-12-11" },
+  { label: "19 Dec - 25 Dec", start: "2026-12-19", end: "2026-12-25" },
   { label: "27 Dec - 01 Jan", start: "2026-12-27", end: "2027-01-01" },
   { label: "10 Jan - 15 Jan", start: "2027-01-10", end: "2027-01-15" },
   { label: "24 Jan - 29 Jan", start: "2027-01-24", end: "2027-01-29" },
@@ -5151,9 +5151,9 @@ Carry sufficient cash, as ATMs are scarce beyond Karnaprayag and Almora. Shared 
 
   confirmedDepartures: [
   {
-    date: "2026-12-06",
+    date: "2026-12-19",
     showOnHomepage: true,
-    seatsLeft: 3,
+    seatsLeft: 8,
     status: "confirmed"
   }
 ],
@@ -7608,7 +7608,7 @@ departureMode: "fixed",
     //{ label: "26 Oct - 30 Oct", start: "2026-10-26", end: "2026-10-30" },
     //{ label: "09 Nov - 13 Nov", start: "2026-11-09", end: "2026-11-13" },
     //{ label: "23 Nov - 27 Nov", start: "2026-11-23", end: "2026-11-27" },
-    { label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
+    //{ label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
     { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
     { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
 { label: "18 Jan - 22 Jan", start: "2027-01-18", end: "2027-01-22" },
@@ -7622,7 +7622,7 @@ departureMode: "fixed",
   ],
   confirmedDepartures: [
   {
-    date: "2026-12-07",
+    date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -7810,7 +7810,7 @@ departureMode: "fixed",
     //{ label: "26 Oct - 30 Oct", start: "2026-10-26", end: "2026-10-30" },
     //{ label: "09 Nov - 13 Nov", start: "2026-11-09", end: "2026-11-13" },
     //{ label: "23 Nov - 27 Nov", start: "2026-11-23", end: "2026-11-27" },
-    { label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
+    //{ label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
     { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
     { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
 { label: "18 Jan - 22 Jan", start: "2027-01-18", end: "2027-01-22" },
@@ -7825,7 +7825,7 @@ departureMode: "fixed",
 
   confirmedDepartures: [
   {
-    date: "2026-12-07",
+    date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -8070,7 +8070,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
     //{ label: "26 Oct - 30 Oct", start: "2026-10-26", end: "2026-10-30" },
     //{ label: "09 Nov - 13 Nov", start: "2026-11-09", end: "2026-11-13" },
     //{ label: "23 Nov - 27 Nov", start: "2026-11-23", end: "2026-11-27" },
-    { label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
+    //{ label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
     { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
     { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
 { label: "18 Jan - 22 Jan", start: "2027-01-18", end: "2027-01-22" },
@@ -8085,7 +8085,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
 
   confirmedDepartures: [
   {
-    date: "2026-12-07",
+    date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -8768,7 +8768,7 @@ itinerary: [
     //{ label: "26 Oct - 30 Oct", start: "2026-10-26", end: "2026-10-30" },
     //{ label: "09 Nov - 13 Nov", start: "2026-11-09", end: "2026-11-13" },
     // label: "23 Nov - 27 Nov", start: "2026-11-23", end: "2026-11-27" },
-    { label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
+    //{ label: "07 Dec - 11 Dec", start: "2026-12-07", end: "2026-12-11" },
     { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
     { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
 { label: "18 Jan - 22 Jan", start: "2027-01-18", end: "2027-01-22" },
@@ -8782,7 +8782,7 @@ itinerary: [
   ],
   confirmedDepartures: [
   {
-    date: "2026-12-07",
+    date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -11336,7 +11336,7 @@ waypoints: [
   //{ label: "19 Oct - 21 Oct", start: "2026-10-19", end: "2026-10-21" },
   //{ label: "02 Nov - 04 Nov", start: "2026-11-02", end: "2026-11-04" },
   //{ label: "16 Nov - 18 Nov", start: "2026-11-16", end: "2026-11-18" },
-  { label: "30 Nov - 02 Dec", start: "2026-11-30", end: "2026-12-02" },
+  //{ label: "30 Nov - 02 Dec", start: "2026-11-30", end: "2026-12-02" },
   { label: "14 Dec - 16 Dec", start: "2026-12-14", end: "2026-12-16" },
   { label: "28 Dec - 30 Dec", start: "2026-12-28", end: "2026-12-30" },
   { label: "11 Jan - 13 Jan", start: "2027-01-11", end: "2027-01-13" },
@@ -11350,7 +11350,7 @@ waypoints: [
 ],
   confirmedDepartures: [
   {
-    date: "2026-09-28",
+    date: "2026-12-14",
     showOnHomepage: false,
     seatsLeft: 0,
     status: "confirmed"
@@ -12130,10 +12130,10 @@ The Dzongri Trek is one of the most rewarding journeys into the Eastern Himalaya
 
   confirmedDepartures: [
     {
-      date: "2026-12-12",
+      date: "2026-12-19",
       showOnHomepage: true,
-      seatsLeft: 8,
-      status: "upcoming"
+      seatsLeft: 6,
+      status: "confirmed"
     }
   ],
 
@@ -13353,7 +13353,7 @@ didYouKnow: [
   dates: [
 //{ label: "31 Oct - 06 Nov", start: "2026-10-31", end: "2026-11-06" },
 //{ label: "14 Nov - 20 Nov", start: "2026-11-14", end: "2026-11-20" },
-{ label: "28 Nov - 04 Dec", start: "2026-11-28", end: "2026-12-04" },
+//{ label: "28 Nov - 04 Dec", start: "2026-11-28", end: "2026-12-04" },
 { label: "12 Dec - 18 Dec", start: "2026-12-12", end: "2026-12-18" },
 { label: "19 Dec - 25 Dec", start: "2026-12-19", end: "2026-12-25" },
 { label: "02 Jan - 08 Jan", start: "2027-01-02", end: "2027-01-08" },
