@@ -8307,7 +8307,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
     date: "2026-12-13",
     showOnHomepage: true,
     seatsLeft: 8,
-    status: "upcoming"
+    status: "confirmed"
   },
 ],
 

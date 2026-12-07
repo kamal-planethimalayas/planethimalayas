@@ -1,21 +1,51 @@
 export const news = [
 
-  {
-  title: "Generally drier spells with isolated morning chill, mist, and dropping night temperatures as winter sets in across higher mountain passes.",
+  
+{
+  title: "❖ An active Western Disturbance is expected to affect Northwest India from the night of 09th December, 2026, bringing rain and snowfall across parts of the Western Himalayas.",
   type: "news",
-  head: "Weather%20Updates", 
-  thumbnail: "/images/main/imd-logo1.png", // 👈 put IMD logo here
-  //<span style="color: red; font-weight: bold;">WATCH (BE UPDATED)</span>
- details:
- ` Higher-altitude and mountain regions are experiencing chilly and cold weather conditions, while lower areas remain mostly dry with no significant fresh snowfall or heavy rain spells in the immediate forecast.`
- },
-  //<ul>
-    //<li>• Isolated thunderstorm activity or lightning with light gusty winds (30-40 kmph) may occur at isolated elevated spots, but widespread heavy precipitation is largely absent.
-    //<li>• Western Himalaya: Jammu & Kashmir/Ladakh, Himachal and Uttarakhand should progressively become drier, with the normal possibility of short-lived western-disturbance events later in October.
-    //<li>• Central Himalaya: Uttarakhand should see a generally improving post-monsoon pattern, but rainfall episodes can still occur early in the month.
-    //<li>• Eastern Himalaya: Sikkim and Arunachal Pradesh remain considerably more moisture-sensitive.
-  //</ul>
-//</li>`
+  head: "Weather Updates",
+  thumbnail: "/images/main/imd-logo1.png",
+
+  // WATCH (BE UPDATED)
+
+  details: `
+    <p><strong>IMD WEATHER OUTLOOK | 07–16 DECEMBER 2026</strong></p>
+
+    <p>Mountain regions across the Himalayas are expected to experience changing weather conditions over the coming days. While isolated rain and snowfall are forecast across parts of the Western Himalayas, an active Western Disturbance from 09th December is likely to bring a more widespread spell of precipitation, particularly over Jammu & Kashmir and Himachal Pradesh.</p>
+
+    <ul>
+      <li><strong>Western Disturbance (09–11 December):</strong> An active system is expected to affect Northwest India from the night of 09th December. Fairly widespread to widespread rain and snowfall are likely over Jammu & Kashmir and Himachal Pradesh during 10–11 December. Isolated heavy rain or snowfall is also likely on 10th December.</li>
+
+      <li><strong>Jammu & Kashmir:</strong> Isolated to scattered precipitation is forecast on 9th December, followed by fairly widespread to widespread rain or snow during 10–11 December. Another isolated spell is possible on 12–13 December. Thunderstorms, lightning and gusty winds may accompany the system.</li>
+
+      <li><strong>Ladakh:</strong> Mostly dry conditions are forecast for 7–8 December, with isolated precipitation possible on 9th December and scattered activity on 10th December. The IMD mountain bulletin does not indicate a widespread snowfall spell over Ladakh during this period.</li>
+
+      <li><strong>Himachal Pradesh:</strong> Isolated precipitation is likely during 8–9 December, becoming more widespread on 10–11 December. Isolated heavy rain or snowfall is possible on 10th December, particularly in higher elevations. Dense fog and cold conditions may affect isolated areas on 7–8 December.</li>
+
+      <li><strong>Uttarakhand:</strong> Isolated rain or snowfall is forecast during 7–13 December. The mountain bulletin indicates isolated activity on 8–9 December, scattered precipitation on 10–11 December and isolated activity again towards 12–13 December.</li>
+
+      <li><strong>Darjeeling & Kalimpong:</strong> IMD's Darjeeling city forecast indicates generally cloudy skies with light rain from 7–12 December. Light rain or thundershowers are also possible in Kalimpong. Snowfall should not be assumed at lower elevations; conditions at higher elevations may differ.</li>
+
+      <li><strong>Sub-Himalayan West Bengal & Sikkim:</strong> Dense fog is likely in isolated areas on 7–8 December. IMD's extended-range outlook indicates isolated to scattered light or moderate rain/snow activity over Sikkim on some days during 10–16 December.</li>
+
+      <li><strong>Arunachal Pradesh & Northeast India:</strong> Fairly widespread to widespread rainfall, with isolated heavy rain and thunderstorms, is forecast over Arunachal Pradesh on 7th December. Isolated to scattered rainfall may continue on 8–9 and 12–13 December. Assam and Meghalaya may also receive isolated to scattered rainfall during 7–8 December.</li>
+
+      <li><strong>Outlook for 10–16 December:</strong> IMD's extended-range forecast indicates an active Western Disturbance may continue to influence the Western Himalayan region and adjoining northwest plains. Scattered to fairly widespread rain or snowfall is likely over the Western Himalayas on some days, with isolated heavy precipitation possible over Kashmir. Isolated to scattered light or moderate rain/snow is also possible over Sikkim and Arunachal Pradesh.</li>
+    </ul>
+
+    <p><strong>Temperature & Visibility:</strong> Minimum temperatures across Northwest India are expected to fall by 2–4°C until 8th December, followed by a gradual rise of 2–3°C on 9–10 December. Dense fog may affect Sub-Himalayan West Bengal, Sikkim, Himachal Pradesh and Gangetic West Bengal during 7–8 December.</p>
+
+    <p><strong>For trekkers:</strong> Weather conditions in the mountains can change rapidly. Fresh snowfall, poor visibility, strong winds and wet or icy trails may affect route accessibility and trekking schedules. Follow local administration and trek-leader advisories before travelling to high-altitude areas.</p>
+
+    <p><strong>For detailed forecasts and regional updates:</strong>
+    <a href="https://internal.imd.gov.in/section/nhac/dynamic/hmc.pdf" target="_blank" rel="noopener noreferrer">IMD Mountain Weather Bulletin</a> |
+    <a href="https://mausam.imd.gov.in/backend/assets/aiwfb_pdf/b22849b384cb17c0584113b3d60f17ed.pdf" target="_blank" rel="noopener noreferrer">All India Weather Forecast Bulletin</a> |
+    <a href="https://internal.imd.gov.in/press_release/20261207_pr_5555.pdf" target="_blank" rel="noopener noreferrer">IMD Press Release – 07 December</a></p>
+
+    <p><em>Forecasts are subject to revision. Please check the latest IMD bulletins before departure.</em></p>
+  `
+},
 
 
   {
