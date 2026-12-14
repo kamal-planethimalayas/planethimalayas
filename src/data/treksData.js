@@ -4849,7 +4849,7 @@ seo: {
   {
     date: "2026-12-21",
     showOnHomepage: true,
-    seatsLeft: 6,
+    seatsLeft: 8,
     status: "confirmed"
   }
 ],
@@ -7067,7 +7067,7 @@ departureMode: "fixed",
   //{ label: "02 Nov - 06 Nov", start: "2026-11-02", end: "2026-11-06" },
   //{ label: "16 Nov - 20 Nov", start: "2026-11-16", end: "2026-11-20" },
   //{ label: "30 Nov - 04 Dec", start: "2026-11-30", end: "2026-12-04" },
-  { label: "14 Dec - 18 Dec", start: "2026-12-14", end: "2026-12-18" },
+  //{ label: "14 Dec - 18 Dec", start: "2026-12-14", end: "2026-12-18" },
   { label: "21 Dec - 25 Dec", start: "2026-12-21", end: "2026-12-25" },
   { label: "04 Jan - 08 Jan", start: "2027-01-04", end: "2027-01-08" },
 { label: "18 Jan - 22 Jan", start: "2027-01-18", end: "2027-01-22" },
@@ -7089,7 +7089,7 @@ departureMode: "fixed",
 
 confirmedDepartures: [
   {
-    date: "2026-12-14",
+    date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -8088,7 +8088,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
     date: "2026-12-21",
     showOnHomepage: true,
     seatsLeft: 8,
-    status: "upcoming"
+    status: "confirmed"
   }
 ],
 
@@ -8289,7 +8289,6 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
   //{ label: "01 Nov - 06 Nov", start: "2026-11-01", end: "2026-11-06" },
   //{ label: "15 Nov - 20 Nov", start: "2026-11-15", end: "2026-11-20" },
   //{ label: "29 Nov - 04 Dec", start: "2026-11-29", end: "2026-12-04" },
-  { label: "13 Dec - 18 Dec", start: "2026-12-13", end: "2026-12-18" },
   { label: "20 Dec - 25 Dec", start: "2026-12-20", end: "2026-12-25" },
     { label: "27 Dec - 01 Jan", start: "2026-12-27", end: "2027-01-01" },
 { label: "10 Jan - 15 Jan", start: "2027-01-10", end: "2027-01-15" },
@@ -8304,7 +8303,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
 
   confirmedDepartures: [
   {
-    date: "2026-12-13",
+    date: "2026-12-20",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "confirmed"
@@ -8527,7 +8526,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
   //{ label: "02 Nov - 04 Nov", start: "2026-11-02", end: "2026-11-04" },
   //{ label: "16 Nov - 18 Nov", start: "2026-11-16", end: "2026-11-18" },
   //{ label: "30 Nov - 02 Dec", start: "2026-11-30", end: "2026-12-02" },
-  { label: "14 Dec - 16 Dec", start: "2026-12-14", end: "2026-12-16" },
+  //{ label: "14 Dec - 16 Dec", start: "2026-12-14", end: "2026-12-16" },
   { label: "28 Dec - 30 Dec", start: "2026-12-28", end: "2026-12-30" },
   { label: "11 Jan - 13 Jan", start: "2027-01-11", end: "2027-01-13" },
 { label: "25 Jan - 27 Jan", start: "2027-01-25", end: "2027-01-27" },
@@ -8541,7 +8540,7 @@ As the mountains gradually fade into the distance, take a moment to reflect on t
 
 confirmedDepartures: [
   {
-    date: "2026-12-14",
+    date: "2026-12-28",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"
@@ -11337,7 +11336,7 @@ waypoints: [
   //{ label: "02 Nov - 04 Nov", start: "2026-11-02", end: "2026-11-04" },
   //{ label: "16 Nov - 18 Nov", start: "2026-11-16", end: "2026-11-18" },
   //{ label: "30 Nov - 02 Dec", start: "2026-11-30", end: "2026-12-02" },
-  { label: "14 Dec - 16 Dec", start: "2026-12-14", end: "2026-12-16" },
+  //{ label: "14 Dec - 16 Dec", start: "2026-12-14", end: "2026-12-16" },
   { label: "28 Dec - 30 Dec", start: "2026-12-28", end: "2026-12-30" },
   { label: "11 Jan - 13 Jan", start: "2027-01-11", end: "2027-01-13" },
 { label: "25 Jan - 27 Jan", start: "2027-01-25", end: "2027-01-27" },
@@ -11350,10 +11349,10 @@ waypoints: [
 ],
   confirmedDepartures: [
   {
-    date: "2026-12-14",
-    showOnHomepage: false,
-    seatsLeft: 0,
-    status: "confirmed"
+    date: "2026-12-28",
+    showOnHomepage: true,
+    seatsLeft: 8,
+    status: "upcoming"
   }
 ],
 
@@ -12119,7 +12118,6 @@ The Dzongri Trek is one of the most rewarding journeys into the Eastern Himalaya
     "🍽️ All Meals – Nutritious meals provided from dinner on Day 1 to packed lunch on Day 7",
 
   dates: [
-    { label: "12 Dec - 18 Dec", start: "2026-12-12", end: "2026-12-18" },
     { label: "19 Dec - 25 Dec", start: "2026-12-19", end: "2026-12-25" },
     { label: "02 Jan - 08 Jan", start: "2027-01-02", end: "2027-01-08" },
     { label: "16 Jan - 22 Jan", start: "2027-01-16", end: "2027-01-22" },
@@ -13354,7 +13352,6 @@ didYouKnow: [
 //{ label: "31 Oct - 06 Nov", start: "2026-10-31", end: "2026-11-06" },
 //{ label: "14 Nov - 20 Nov", start: "2026-11-14", end: "2026-11-20" },
 //{ label: "28 Nov - 04 Dec", start: "2026-11-28", end: "2026-12-04" },
-{ label: "12 Dec - 18 Dec", start: "2026-12-12", end: "2026-12-18" },
 { label: "19 Dec - 25 Dec", start: "2026-12-19", end: "2026-12-25" },
 { label: "02 Jan - 08 Jan", start: "2027-01-02", end: "2027-01-08" },
 { label: "16 Jan - 22 Jan", start: "2027-01-16", end: "2027-01-22" },
@@ -13369,7 +13366,7 @@ didYouKnow: [
 
     confirmedDepartures: [
   {
-    date: "2026-12-12",
+    date: "2026-12-19",
     showOnHomepage: true,
     seatsLeft: 8,
     status: "upcoming"

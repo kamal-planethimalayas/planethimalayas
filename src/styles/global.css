@@ -548,8 +548,8 @@ backdrop-filter: blur(15px);
 .confirmed-section h2 span {
   color: #ff7300;
   border-bottom: 4px solid #ff7300;
-  display: inline-block;
-  margin-bottom: 4px;
+  display: block;
+  width: fit-content;
 }
 
 .section-subtext {
