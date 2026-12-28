@@ -129,5 +129,15 @@ export const testimonials = [
     rating: 5,
     text:
       `We did a small trek to Dodital in Uttarakhand with Planethimalayas. I did this trek with my family.My daughter of 9years was the most excited member. As it was a family trek, I requested Planethimalayas to be mindful of the probable challenges as a family. Planethimalayas made all necessary arrangements for timely meals, suitable tent, sleeping bag, toilet tent, etc. The support team consisting of guide, cook, porter has been very helpful. Thank you Planethimalayas for making this possible.`  
-  },  
+  },
+  {
+    id: 13,
+    name: "Jeet Chaudhary",
+    location: "Arunachal Pradesh",
+    image: "https://res.cloudinary.com/dr44hob9b/image/upload/v1798466861/IMG-20261223-WA0002_jtigfx.jpg",
+    instagram: "jeetchaudhary_215",
+    rating: 5,
+    text:
+      `One of the best experiences of my life! The Dzongri Trek was truly unforgettable, with breathtaking Himalayan views and memories to cherish forever. A big thank you to Planethimalayas for arranging everything so perfectly — from a friendly, companion-like guide to delicious fresh Himalayan cuisine and cosy warm stays. Everything was thoughtfully organised, making the journey even more special. Highly recommended! ❤️🏔️`  
+  },    
 ];
